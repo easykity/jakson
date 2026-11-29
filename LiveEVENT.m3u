@@ -1,58 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4677.png" group-title="Football", FC Goa vs Kerala Blasters SONYLIV PPV AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=46cb20d99599065c0da8a3b5c348fd70:4bf6a8b32a21aa8b5904178aeafd9dee
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/b6atptumaf/out/v1/e91e7f7f4a2b4982815102cc182e2801/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4677.png" group-title="Football", FC Goa vs Kerala Blasters SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795991454~acl=/*~id=70975463095762647375608227748300~hmac=943fb39b6a69ecc04be540c845dde87b21f95359a94f423029a3ca244a406337
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4677.png" group-title="Football", FC Goa vs Kerala Blasters SONYLIV HIN - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795991454~acl=/*~id=70975463095762647375608227748300~hmac=943fb39b6a69ecc04be540c845dde87b21f95359a94f423029a3ca244a406337
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4677.png" group-title="Football", FC Goa vs Kerala Blasters SONYLIV - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2911/MAL/std_lrh-800300010.m3u8?hdnea=exp=1795991454~acl=/*~id=70975463095762647375608227748300~hmac=943fb39b6a69ecc04be540c845dde87b21f95359a94f423029a3ca244a406337
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6531.png" group-title="Football", Udinese vs Fiorentina PARAMOUNT+ - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=37896dadd070e07cb321a1cb7b2e013d:e17458cf57460a5de6bfcbadb9130ee7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fqweonbr6w/out/v1/7d9360ccd5404ae88d6089b46c132fb8/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6531.png" group-title="Football", Udinese vs Fiorentina DAZN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a941312b73cf49511103766937b1c59e:e6685a687fb18848b1baa8234a162989
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/il0j73hglc/out/v1/38d29480cefc4a80a4dcbec9e7eb5402/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6531.png" group-title="Football", Udinese vs Fiorentina FUBO SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6531.png" group-title="Football", Udinese vs Fiorentina PEACOCK ES - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a142b3adba4d55291a364e89bff94de0:6b2db729f2230f1734e7fef04ef92211
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9r99lflebv/out/v1/55312afec05d457e89921693a7456d68/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6531.png" group-title="Football", Udinese vs Fiorentina DAZN ITALIA - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f75eecd60cc409f394f75b2232bb57a9:c23ff6d0120b1f7ff0cc60757a6eb4f6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8xuvy7e1rg/out/v1/25d6244b1b344822b8b0b7c58dabf6bb/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6531.png" group-title="Football", Udinese vs Fiorentina beIN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6531.png" group-title="Football", Udinese vs Fiorentina Sport CZ - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="Football", Everton vs Liverpool FC FUBO SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -81,6 +27,12 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=8af4efb0817b847f6b52f936e9aa783d&t=1795950500
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="Football", Everton vs Liverpool FC PLAYZ TV HD
 https://www.rtmpcdn.com/live/migu1.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4680.png" group-title="Football", Swansea City vs Cardiff City PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b43fc97cd1b5d1454259f89ab0adb8bd:bc4c911efd6f43a5ee98e8a9f045f9ec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yklo3xitu4/out/v1/449e62f1ebea438289c58dd254978fcd/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4680.png" group-title="Football", Swansea City vs Cardiff City beIN ENGLISH - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -93,3 +45,85 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6675.png" group-title="Football", 1. FC Magdeburg vs Energie Cottbus SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6756.png" group-title="Football", Eintracht Braunschweig vs VfL Wolfsburg SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4683.png" group-title="Football", SpVgg Greuther Fürth vs Arminia Bielefeld SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6759.png" group-title="Football", Granada vs AD Ceuta LaLiga Hypermotion
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6829.png" group-title="Football", Valencia vs Osasuna DAZN SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cddadb4e55c35aee3a7014639665834:7349dc83ca998c9f2917599a72f16a5f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kreoeg9mf7/out/v1/7fd3a3b670d5488e918c73d544bb6055/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6829.png" group-title="Football", Valencia vs Osasuna PREMIER SPORTS AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6829.png" group-title="Football", Valencia vs Osasuna CAZE TV BR AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6829.png" group-title="Football", Valencia vs Osasuna D SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6829.png" group-title="Football", Valencia vs Osasuna TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/4685.png" group-title="Football", Feyenoord vs AFC Ajax SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6761.png" group-title="Football", East Bengal FC vs Mohun Bagan Super Giant SONYLIV PPV - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6761.png" group-title="Football", East Bengal FC vs Mohun Bagan Super Giant SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6761.png" group-title="Football", East Bengal FC vs Mohun Bagan Super Giant SONYLIV HIN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6761.png" group-title="Football", East Bengal FC vs Mohun Bagan Super Giant SONYLIV BEN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive2911/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6762.png" group-title="Football", Sassuolo vs SSC Napoli beIN ENGLISH - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6762.png" group-title="Football", Sassuolo vs SSC Napoli Sport CZ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6763.png" group-title="Football", Brighton & Hove Albion vs Newcastle United SKY SPORTS PL - AQ
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
