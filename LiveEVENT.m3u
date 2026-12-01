@@ -1,7 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9271.png" group-title="Football", Kashiwa Reysol vs Công An Hà Nội TAPMAD - AQ
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9272.png" group-title="Football", Pohang Steelers vs Shanghai Port TAPMAD - AQ
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6866.png" group-title="Football", Vissel Kobe vs Newcastle Jets SPORTDIGITAL AQ
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9273.png" group-title="Football", Beijing Guoan vs Ratchaburi HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6869.png" group-title="Football", Buriram United vs Kyoto Sanga FC HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9274.png" group-title="Football", Johor Darul Ta'zim vs Daejeon Hana Citizen HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9317.png" group-title="Football", Australia U17 vs Senegal U17 HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9318.png" group-title="Football", Mali U17 vs Dominican Republic U17 HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/8116.png" group-title="Football", South Korea U17 vs Japan U17 HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?
