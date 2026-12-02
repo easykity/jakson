@@ -61,6 +61,8 @@ https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13086.png" group-title="Football", AD Ceuta vs Cádiz HD STREAM
 https://live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=a29972f747a22ba58ae36f210f4da3bf&wsABSTime=1796274816
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13087.png" group-title="Football", Club Portugalete vs Deportivo de A Coruña HD STREAM
+https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=0ed59325bdea393fc0b73e48bf4f3de3&wsABSTime=1796277514
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6916.png" group-title="Football", Real Sociedad vs Real Madrid beIN SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -85,3 +87,5 @@ https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=2d95ce3942e
 https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6916.png" group-title="Football", Real Sociedad vs Real Madrid ARABIC SD
 https://a.korax90.co/my/111/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13088.png" group-title="Football", UE Sant Andreu vs Eibar HD STREAM
+https://live1.quickscoreboardz.com/live/channel10/playlist.m3u8?wsSecret=2cc0c75e312c2cc387a987abc9ca7110&wsABSTime=1796277591
