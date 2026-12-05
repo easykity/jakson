@@ -1,4 +1,4 @@
-name: KSA SERVER 05-12 Live
+name: KSA SERVER Auto Update
 
 on:
   schedule:
@@ -30,6 +30,7 @@ jobs:
       - name: Run generator script
         env:
           KSA_SERVER1: ${{ secrets.KSA_SERVER1 }}
+          KSA_SERVER2: ${{ secrets.KSA_SERVER2 }}
         run: python scripts/generate.py
 
       - name: Commit and Push changes
