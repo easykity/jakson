@@ -15,14 +15,13 @@ except ImportError:
     HAS_CURL_CFFI = False
 
 # ---------------- Configuration ----------------
-JSON_URL_FOOTBALL = (os.environ.get("KSA_SERVER1") or "").strip()
-JSON_URL_CRICKET = (os.environ.get("KSA_SERVER2") or "").strip()
+KSA_SERVER1_URL = (os.environ.get("KSA_SERVER1") or "").strip()
+KSA_SERVER2_URL = (os.environ.get("KSA_SERVER2") or "").strip()
+
 ASSET_DIR = "ASSET"
 POSTERS_DIR = "posters"
 PLAYLIST_FILE = "LiveEVENT.m3u"
-TEMPLATE_VERSION = "v9"
-
-SEPARATOR_LINE = "#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡"
+TEMPLATE_VERSION = "v8"
 
 # Poster dimensions (16:9)
 POSTER_WIDTH = 800
@@ -36,6 +35,8 @@ RAW_BASE_URL = f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}
 GOOGLE_FONT_URL = "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf"
 LOCAL_FONT_CACHE = "/tmp/Poppins-Bold.ttf"
 
+SEPARATOR_LINE = "#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡"
+
 BROWSER_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
@@ -43,14 +44,11 @@ BROWSER_HEADERS = {
 
 
 def get_background_path(base_name):
-    if os.path.isdir(ASSET_DIR):
-        files = os.listdir(ASSET_DIR)
-        for ext in ("png", "jpg", "jpeg", "webp"):
-            target = f"{base_name.lower()}.{ext}"
-            for file_name in files:
-                if file_name.lower() == target:
-                    return os.path.join(ASSET_DIR, file_name)
-    raise FileNotFoundError(f"No '{base_name}' background image found in '{ASSET_DIR}' folder!")
+    for ext in ("png", "jpg", "jpeg", "webp", "PNG", "JPG", "JPEG"):
+        candidate = os.path.join(ASSET_DIR, f"{base_name}.{ext}")
+        if os.path.exists(candidate):
+            return candidate
+    raise FileNotFoundError(f"Background image '{base_name}.png' not found in '{ASSET_DIR}' folder!")
 
 
 def ensure_google_font():
@@ -192,12 +190,6 @@ def is_match_active(match):
         return True
 
 
-def get_match_category(match, default_cat="Sports"):
-    event = match.get("event") or {}
-    cat = event.get("category") or match.get("category") or match.get("cat") or default_cat
-    return str(cat).strip()
-
-
 def run_pngquant(input_path, output_path, quality_range):
     if os.path.exists(output_path):
         os.remove(output_path)
@@ -251,7 +243,6 @@ def save_compressed_png(img, output_path, max_kb=250):
         print(f"Poster created: {output_path} ({os.path.getsize(output_path) // 1024} KB)")
         return
 
-    # Pillow fallback with smooth Floyd-Steinberg dithering if pngquant is unavailable
     for candidate in (rgb, rgb.resize((640, 360), Image.Resampling.LANCZOS)):
         q = candidate.quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG)
         buf = BytesIO()
@@ -361,63 +352,33 @@ def create_poster(match, bg_path, font_path, output_path):
     save_compressed_png(bg, output_path, max_kb=250)
 
 
-def category_priority(cat_name):
-    c = (cat_name or "Other").strip().lower()
-    if c == "football":
-        return (0, c)
-    elif c == "cricket":
-        return (1, c)
-    return (2, c)
-
-
-def fetch_matches(json_url, label):
-    print(f"Fetching {label} JSON data...")
-    data = None
-    last_err = None
-
-    try:
-        resp = requests.get(json_url, headers={"User-Agent": BROWSER_HEADERS["User-Agent"]}, timeout=20)
-        resp.raise_for_status()
-        data = resp.json()
-    except Exception as e:
-        last_err = e
-        print(f"{label}: requests failed ({e}), trying curl_cffi...")
-
-    if data is None and HAS_CURL_CFFI:
-        try:
-            resp = cf_requests.get(json_url, impersonate="chrome", timeout=20)
-            resp.raise_for_status()
-            data = resp.json()
-        except Exception as e:
-            last_err = e
-
-    if data is None:
-        raise RuntimeError(f"Failed to fetch {label}: {last_err}")
-
-    if isinstance(data, dict):
-        for key in ("data", "matches", "events", "items", "results"):
-            if isinstance(data.get(key), list):
-                data = data[key]
-                break
-
-    if not isinstance(data, list):
-        print(f"{label}: unexpected JSON type {type(data).__name__}")
+def fetch_matches(url, label):
+    if not url:
         return []
+    print(f"Fetching {label} JSON data...")
+    resp = requests.get(url, headers={"User-Agent": BROWSER_HEADERS["User-Agent"]}, timeout=20)
+    resp.raise_for_status()
+    data = resp.json()
+    return [m for m in data if is_match_active(m)]
 
-    print(f"{label}: total {len(data)} matches fetched.")
-    return data
 
-
-def build_m3u_entries(matches, group_title):
+def build_stream_lines(matches, group_title, poster_prefix, bg_path, font_path, active_filenames):
     lines = []
     for m in matches:
+        match_id = m.get("id")
+        filename = f"{poster_prefix}_{match_id}.png"
+        active_filenames.add(filename)
+        poster_path = os.path.join(POSTERS_DIR, filename)
+
+        if not os.path.exists(poster_path):
+            create_poster(m, bg_path, font_path, poster_path)
+
         streams = m.get("dashStreams") or []
         if not streams:
             continue
 
-        match_id = m.get("id")
         match_title = (m.get("title") or "").strip()
-        poster_url = f"{RAW_BASE_URL}/{match_id}.png"
+        poster_url = f"{RAW_BASE_URL}/{filename}"
 
         for s in streams:
             if not isinstance(s, dict):
@@ -441,18 +402,15 @@ def build_m3u_entries(matches, group_title):
                     lines.append(f"#KODIPROP:inputstream.adaptive.license_key={stream_key}")
 
             lines.append(stream_url)
+
     return lines
 
 
 def main():
-    if not JSON_URL_FOOTBALL:
-        raise ValueError("KSA_SERVER1 secret not found! Check GitHub Secrets and KSA SERVER.yml.")
-    if not JSON_URL_CRICKET:
-        raise ValueError("KSA_SERVER2 secret not found! Check GitHub Secrets and KSA SERVER.yml.")
+    if not KSA_SERVER1_URL and not KSA_SERVER2_URL:
+        raise ValueError("Neither KSA_SERVER1 nor KSA_SERVER2 secret found! Please check GitHub Secrets.")
 
     os.makedirs(POSTERS_DIR, exist_ok=True)
-    football_bg_path = get_background_path("football")
-    cricket_bg_path = get_background_path("cricket")
     font_path = ensure_google_font()
 
     version_file = os.path.join(POSTERS_DIR, ".poster_version")
@@ -470,33 +428,33 @@ def main():
         with open(version_file, "w", encoding="utf-8") as f:
             f.write(TEMPLATE_VERSION)
 
-    raw_football = fetch_matches(JSON_URL_FOOTBALL, "KSA_SERVER1 (Football)")
-    raw_cricket = fetch_matches(JSON_URL_CRICKET, "KSA_SERVER2 (Cricket)")
-
-    football_matches = [m for m in raw_football if is_match_active(m)]
-    cricket_matches = [m for m in raw_cricket if is_match_active(m)]
-
-    print(f"Active matches -> Football: {len(football_matches)}, Cricket: {len(cricket_matches)}")
-
     active_filenames = {".poster_version"}
+    football_lines = []
+    cricket_lines = []
 
-    for m in football_matches:
-        match_id = m.get("id")
-        filename = f"{match_id}.png"
-        active_filenames.add(filename)
-        poster_path = os.path.join(POSTERS_DIR, filename)
+    if KSA_SERVER1_URL:
+        football_bg = get_background_path("football")
+        football_matches = fetch_matches(KSA_SERVER1_URL, "Football (KSA_SERVER1)")
+        football_lines = build_stream_lines(
+            football_matches,
+            group_title="Football",
+            poster_prefix="football",
+            bg_path=football_bg,
+            font_path=font_path,
+            active_filenames=active_filenames,
+        )
 
-        if not os.path.exists(poster_path):
-            create_poster(m, football_bg_path, font_path, poster_path)
-
-    for m in cricket_matches:
-        match_id = m.get("id")
-        filename = f"{match_id}.png"
-        active_filenames.add(filename)
-        poster_path = os.path.join(POSTERS_DIR, filename)
-
-        if not os.path.exists(poster_path):
-            create_poster(m, cricket_bg_path, font_path, poster_path)
+    if KSA_SERVER2_URL:
+        cricket_bg = get_background_path("cricket")
+        cricket_matches = fetch_matches(KSA_SERVER2_URL, "Cricket (KSA_SERVER2)")
+        cricket_lines = build_stream_lines(
+            cricket_matches,
+            group_title="Cricket",
+            poster_prefix="cricket",
+            bg_path=cricket_bg,
+            font_path=font_path,
+            active_filenames=active_filenames,
+        )
 
     for existing_file in os.listdir(POSTERS_DIR):
         if existing_file not in active_filenames:
@@ -505,16 +463,12 @@ def main():
                 os.remove(old_path)
                 print(f"Old poster deleted: {old_path}")
 
-    football_entries = build_m3u_entries(football_matches, "Football")
-    cricket_entries = build_m3u_entries(cricket_matches, "Cricket")
-    print(f"M3U lines -> Football: {len(football_entries)}, Cricket: {len(cricket_entries)}")
-
     m3u_lines = ["#EXTM3U"]
-    m3u_lines.extend(football_entries)
+    m3u_lines.extend(football_lines)
     m3u_lines.extend([""] * 10)
     m3u_lines.append(SEPARATOR_LINE)
     m3u_lines.extend([""] * 10)
-    m3u_lines.extend(cricket_entries)
+    m3u_lines.extend(cricket_lines)
 
     with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(m3u_lines) + "\n")
