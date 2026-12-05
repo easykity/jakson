@@ -371,14 +371,41 @@ def category_priority(cat_name):
 
 
 def fetch_matches(json_url, label):
-    if not json_url:
-        print(f"Warning: {label} secret is empty. Skipping...")
-        return []
     print(f"Fetching {label} JSON data...")
-    resp = requests.get(json_url, headers={"User-Agent": BROWSER_HEADERS["User-Agent"]}, timeout=20)
-    resp.raise_for_status()
-    data = resp.json()
-    return data if isinstance(data, list) else []
+    data = None
+    last_err = None
+
+    try:
+        resp = requests.get(json_url, headers={"User-Agent": BROWSER_HEADERS["User-Agent"]}, timeout=20)
+        resp.raise_for_status()
+        data = resp.json()
+    except Exception as e:
+        last_err = e
+        print(f"{label}: requests failed ({e}), trying curl_cffi...")
+
+    if data is None and HAS_CURL_CFFI:
+        try:
+            resp = cf_requests.get(json_url, impersonate="chrome", timeout=20)
+            resp.raise_for_status()
+            data = resp.json()
+        except Exception as e:
+            last_err = e
+
+    if data is None:
+        raise RuntimeError(f"Failed to fetch {label}: {last_err}")
+
+    if isinstance(data, dict):
+        for key in ("data", "matches", "events", "items", "results"):
+            if isinstance(data.get(key), list):
+                data = data[key]
+                break
+
+    if not isinstance(data, list):
+        print(f"{label}: unexpected JSON type {type(data).__name__}")
+        return []
+
+    print(f"{label}: total {len(data)} matches fetched.")
+    return data
 
 
 def build_m3u_entries(matches, group_title):
@@ -418,8 +445,10 @@ def build_m3u_entries(matches, group_title):
 
 
 def main():
-    if not JSON_URL_FOOTBALL and not JSON_URL_CRICKET:
-        raise ValueError("KSA_SERVER1 and KSA_SERVER2 secrets not found! Please check GitHub Secrets.")
+    if not JSON_URL_FOOTBALL:
+        raise ValueError("KSA_SERVER1 secret not found! Check GitHub Secrets and KSA SERVER.yml.")
+    if not JSON_URL_CRICKET:
+        raise ValueError("KSA_SERVER2 secret not found! Check GitHub Secrets and KSA SERVER.yml.")
 
     os.makedirs(POSTERS_DIR, exist_ok=True)
     football_bg_path = get_background_path("football")
@@ -441,8 +470,13 @@ def main():
         with open(version_file, "w", encoding="utf-8") as f:
             f.write(TEMPLATE_VERSION)
 
-    football_matches = [m for m in fetch_matches(JSON_URL_FOOTBALL, "KSA_SERVER1 (Football)") if is_match_active(m)]
-    cricket_matches = [m for m in fetch_matches(JSON_URL_CRICKET, "KSA_SERVER2 (Cricket)") if is_match_active(m)]
+    raw_football = fetch_matches(JSON_URL_FOOTBALL, "KSA_SERVER1 (Football)")
+    raw_cricket = fetch_matches(JSON_URL_CRICKET, "KSA_SERVER2 (Cricket)")
+
+    football_matches = [m for m in raw_football if is_match_active(m)]
+    cricket_matches = [m for m in raw_cricket if is_match_active(m)]
+
+    print(f"Active matches -> Football: {len(football_matches)}, Cricket: {len(cricket_matches)}")
 
     active_filenames = {".poster_version"}
 
@@ -471,12 +505,16 @@ def main():
                 os.remove(old_path)
                 print(f"Old poster deleted: {old_path}")
 
+    football_entries = build_m3u_entries(football_matches, "Football")
+    cricket_entries = build_m3u_entries(cricket_matches, "Cricket")
+    print(f"M3U lines -> Football: {len(football_entries)}, Cricket: {len(cricket_entries)}")
+
     m3u_lines = ["#EXTM3U"]
-    m3u_lines.extend(build_m3u_entries(football_matches, "Football"))
+    m3u_lines.extend(football_entries)
     m3u_lines.extend([""] * 10)
     m3u_lines.append(SEPARATOR_LINE)
     m3u_lines.extend([""] * 10)
-    m3u_lines.extend(build_m3u_entries(cricket_matches, "Cricket"))
+    m3u_lines.extend(cricket_entries)
 
     with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(m3u_lines) + "\n")
