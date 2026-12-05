@@ -20,7 +20,7 @@ JSON_URL_CRICKET = (os.environ.get("KSA_SERVER2") or "").strip()
 ASSET_DIR = "ASSET"
 POSTERS_DIR = "posters"
 PLAYLIST_FILE = "LiveEVENT.m3u"
-TEMPLATE_VERSION = "v8"
+TEMPLATE_VERSION = "v9"
 
 SEPARATOR_LINE = "#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡"
 
