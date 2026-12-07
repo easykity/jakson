@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14614.png" group-title="Football", Kasımpaşa vs Göztepe HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14615.png" group-title="Football", Córdoba vs UD Las Palmas DAZN SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
