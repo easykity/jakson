@@ -69,8 +69,10 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iosabvj67h/out/v1
 https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/Footlive0812/ENG/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14625.png" group-title="Football", Villarreal vs Sabah FK HD SERVER
 https://hdl4.hzzdkj.cn/live/79681172.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14645.png" group-title="Football", Al-Ahli vs Shabab Al-Ahli Dubai TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14645.png" group-title="Football", Al-Ahli vs Shabab Al-Ahli Dubai CRICFy LIVE
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?
 
 
 
