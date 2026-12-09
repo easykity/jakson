@@ -65,6 +65,12 @@ https://hdl4.hzzdkj.cn/live/64551271.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b06b5a8d1f64fa6d6f940722a3d7d84:e2e971f4fd42967352ffafc7ff21c01f
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kju1vrw3td/out/v1/a1fa0086a1044d6b8ab5759c78754ee7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14634.png" group-title="Football", ŠK Slovan Bratislava vs Shakhtar Donetsk PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ed3178a51b84fa1e7c0e9e93eacf55b:2ea4c7496e84466d0cd4492d4b19dbad
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjh0l7e7vf/out/v1/8b1793148a624164983647ca7c85c65d/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14634.png" group-title="Football", ŠK Slovan Bratislava vs Shakhtar Donetsk SonyLiv Prime - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
