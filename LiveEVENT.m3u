@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14656.png" group-title="Football", Arkadag FK vs Al-Jazira CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14657.png" group-title="Football", Gol Gohar Sirjan vs Al-Muharraq SC CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?
 
 
 
