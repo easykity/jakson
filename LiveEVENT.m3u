@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14658.png" group-title="Football", Al Khaldiya vs Al Kuwait SC CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14659.png" group-title="Football", Al Nahda SC vs Al Faisaly SC CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14660.png" group-title="Football", Al-Rayyan vs Al-Taawoun CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14661.png" group-title="Football", Al-Wahda FC vs Nasaf Qarshi CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
 
 
 
