@@ -1,4 +1,24 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="Football", Kerala Blasters vs Sporting Delhi SONYLIV PPV - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0deaad7e7ee0944d0e02da0c78475cc9:95e2a5a89d30addacab1abc6bd775144
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="Football", Kerala Blasters vs Sporting Delhi SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120305/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="Football", Kerala Blasters vs Sporting Delhi SONYLIV HIN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="Football", Kerala Blasters vs Sporting Delhi SONYLIV Tam - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15497.png" group-title="Football", Abha vs Al-Riyadh HD STREAM
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15197.png" group-title="Football", Công An Hà Nội vs Preah Khan Reach Svay Rieng FC FK YU sPIGtzXXX
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+https://hoast-plm.shop/playztv/links.php?id=mewatch2.mpd
 
 
 
