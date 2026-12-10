@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15521.png" group-title="Football", Chennaiyin FC vs Churchill Brothers SC SONYLIV PPV - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9edd36675ee5b5c98d699a553f3c4583:a6f7d5dabdf6e84cb73cb17e7eeafebd
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/sxvirxms03/out/v1/ebb2d32a22ba4e61996d5313f835e124/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15521.png" group-title="Football", Chennaiyin FC vs Churchill Brothers SC SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15521.png" group-title="Football", Chennaiyin FC vs Churchill Brothers SC SONYLIV HIN - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15521.png" group-title="Football", Chennaiyin FC vs Churchill Brothers SC SONYLIV TAM - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15498.png" group-title="Football", Al Faisaly vs Al-Khaleej HD STREAM
 https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15307.png" group-title="Football", France U17 vs Italy U17 TSN SPORTS - AQ
@@ -33,6 +21,24 @@ https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7c6bc16ba43ba9c5b1e879b892c286f2:e9c3dbc650880c44208237a8e2a2d596
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6jrl80tr0/out/v1/4c95f866c7cc46268f067f48f8c3b992/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15478.png" group-title="Football", FC Kairat Almaty vs Universitatea Craiova SONYLIV PPV - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60cc7f1411965ea768d5739097fe2aca:3b0550f23da23039d974f249e205a0d2
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/gmwbep1ho6/out/v1/a1fd6df5a62e4321940ad56516a2e524/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15478.png" group-title="Football", FC Kairat Almaty vs Universitatea Craiova SONYLIV PPV S2 - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aaeef9cda5868a50f155a6f77da1f5b4:902d1b0cb79e57bdb44113614bf5dd3e
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/k6auh2bfh3/out/v1/935ce11625bc4ca0b732c613d7f78da5/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15478.png" group-title="Football", FC Kairat Almaty vs Universitatea Craiova SPORT 1 CZ AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15478.png" group-title="Football", FC Kairat Almaty vs Universitatea Craiova SONYLIV AQ
 https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1012/ENG/master.m3u8
 
@@ -56,28 +62,6 @@ https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1012/ENG/master.
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="Cricket", South Africa Women vs India Women WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="Cricket", South Africa Women vs India Women SKY CRICKET AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="Cricket", South Africa Women vs India Women WILLOW S2 - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="Cricket", South Africa Women vs India Women SS SPORTS 1 - [IND]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
-https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="Cricket", South Africa Women vs India Women A SPORTS - AQ
-https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15198.png" group-title="Cricket", International League T20 WILLOW - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -112,3 +96,37 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mp
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15198.png" group-title="Cricket", International League T20 FANCODE [IND]
 https://in-mc-vod.fancode.com/mumbai/4251073_english_hls_73d193f75482488_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh WILLOW - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh FANCODE - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh TAPMAD - AQ [ASIA]
+https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh WILLOW - ALT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh A SPORTS - AQ
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh T SPORTS HD
+https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh WILLOW S2 - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15199.png" group-title="Cricket", South Africa vs Bangladesh TAMASHA PRO AQ
+https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8
