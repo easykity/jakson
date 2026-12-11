@@ -38,32 +38,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="Cricket", Australia vs New Zealand WILLOW AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c3b159f13e02f418a94b826ab7c1777a:713b7e644cfc2cc25debf2d34363c0bb
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="Cricket", Australia vs New Zealand TNT SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="Cricket", Australia vs New Zealand FANCODE AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="Cricket", Australia vs New Zealand WILLOW SPORTS AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="Cricket", Australia vs New Zealand TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="Cricket", South Africa Women vs India Women WILLOW - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -86,25 +60,3 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="Cricket", South Africa Women vs India Women A SPORTS - AQ
 https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_16164.png" group-title="Cricket", India vs Indonesia WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_16164.png" group-title="Cricket", India vs Indonesia SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797026316~acl=/*~id=26883514053846463883432463379496~hmac=697bc92953c9daee960f0004b9b71dde44c3d24dce4f4624a3215cf121881ec5
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_16164.png" group-title="Cricket", India vs Indonesia STARZPLAY - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_16164.png" group-title="Cricket", India vs Indonesia WILLOW- ALT
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_16164.png" group-title="Cricket", India vs Indonesia TEN CRICKET HD
-https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
