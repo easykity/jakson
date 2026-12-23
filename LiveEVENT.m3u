@@ -20,3 +20,25 @@
 
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3288.png" group-title="Cricket", Adelaide Strikers vs Sydney Thunder WILLOW - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3288.png" group-title="Cricket", Adelaide Strikers vs Sydney Thunder WILLOW - ALT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3288.png" group-title="Cricket", Adelaide Strikers vs Sydney Thunder SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3288.png" group-title="Cricket", Adelaide Strikers vs Sydney Thunder TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3288.png" group-title="Cricket", Adelaide Strikers vs Sydney Thunder PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3288.png" group-title="Cricket", Adelaide Strikers vs Sydney Thunder TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3288.png" group-title="Cricket", Adelaide Strikers vs Sydney Thunder SandBrix HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
