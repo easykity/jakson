@@ -1,11 +1,41 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3375.png" group-title="Football", Millwall vs Wolverhampton PARAMOUNT+ - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3389.png" group-title="Football", Neom SC vs Al-Ahli SportDigital FussBall
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5fbe6d825359885b0302297857006e83:91810b0e60486e45c2aef429cf4d240b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jxueylggri/out/v1/e78b971a4dba4e03a889e21b9ab22031/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3375.png" group-title="Football", Millwall vs Wolverhampton beIN ENGLISH - AQ
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3376.png" group-title="Football", Birmingham City vs Portsmouth PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d52895f390d9f127d6db635d66eb2f44:d4e197b09733dba2531f2046dfb0e701
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8ro7gmaxl/out/v1/ab5dcb327b404af287f1576e7f31cfde/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3377.png" group-title="Football", Bristol City vs West Ham United PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=39ef005742c0fcc14694012c8919b0bd:26ec532728fa32f8f9c4be5db7ac9af3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmrsjgavc0/out/v1/0e188d8f888e451f965853629f2894df/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3379.png" group-title="Football", Middlesbrough vs Preston North End PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=75de2efc8c3f2e602f734eedf81f1015:e95677e3e4aeaec6df331bbb1bb19a28
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mcmh2oeeyv/out/v1/1b042d80e5d94c4ab94c9786ee8f16d2/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3384.png" group-title="Football", West Bromwich Albion vs Stoke City PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97091001785e75a4ce2ad891e19060bf:704cadddcf981e8df3c4191957928da0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/egupqp9jy1/out/v1/56ea4b98c95a4ca2be4c5653171e57f0/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3385.png" group-title="Football", Wrexham vs Bolton Wanderers PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fd2e91bc92b95e8711b9ffa2b88c5138:7d9579f83dc2d1b69baf9222e82ed6f0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrjbgp6nte/out/v1/1cad81791664437e915f50abf901d8eb/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3385.png" group-title="Football", Wrexham vs Bolton Wanderers beIN ENGLISH - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
