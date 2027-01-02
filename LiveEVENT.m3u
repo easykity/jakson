@@ -41,6 +41,36 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3397.png" group-title="Football", Arsenal vs Ipswich Town FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3398.png" group-title="Football", Brentford vs Crystal Palace FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3399.png" group-title="Football", Liverpool FC vs Coventry City FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3400.png" group-title="Football", Nottingham Forest vs Fulham FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3401.png" group-title="Football", Sunderland vs Hull City FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd
 
 
 
